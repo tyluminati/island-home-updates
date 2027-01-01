@@ -1,8 +1,8 @@
 {
- "code": 17,
- "version": "2.4.3",
- "apk": "IslandHome-2.4.3.apk",
+ "code": 18,
+ "version": "2.4.4",
+ "apk": "IslandHome-2.4.4.apk",
  "size": 12025883,
- "sha256": "00ae01897f3c32a013af0841ae9f1cc220c24411fba67e530c4edc76e5b71301",
- "notes": "A new Island Home icon."
+ "sha256": "e10ecb45fe5af5ad2f51e974a66aeef3a281d0edcea36fd7c7535a664f5f86bd",
+ "notes": "Checks for updates every half hour."
 }
