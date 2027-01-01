@@ -1,8 +1,8 @@
 {
- "code": 18,
- "version": "2.4.4",
- "apk": "IslandHome-2.4.4.apk",
- "size": 12025883,
- "sha256": "e10ecb45fe5af5ad2f51e974a66aeef3a281d0edcea36fd7c7535a664f5f86bd",
- "notes": "Checks for updates every half hour."
+ "code": 21,
+ "version": "2.5.2",
+ "apk": "IslandHome-2.5.2.apk",
+ "size": 12030053,
+ "sha256": "00b2a28ba2dc86187c51aa91941e7277a368f6d8e19f311a313d3be8c98b8a21",
+ "notes": "Playlist categories, and a smaller Spotify menu."
 }
