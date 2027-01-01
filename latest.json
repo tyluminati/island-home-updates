@@ -1,8 +1,8 @@
 {
- "code": 16,
- "version": "2.4.2",
- "apk": "IslandHome-2.4.2.apk",
- "size": 12419099,
- "sha256": "5fb1d975180e83f0596cc50a43617b88948c9c5c77233628b44edb198573b666",
- "notes": "Sharper app icons that fit their shape, and a Check for updates button."
+ "code": 17,
+ "version": "2.4.3",
+ "apk": "IslandHome-2.4.3.apk",
+ "size": 12025883,
+ "sha256": "00ae01897f3c32a013af0841ae9f1cc220c24411fba67e530c4edc76e5b71301",
+ "notes": "A new Island Home icon."
 }
